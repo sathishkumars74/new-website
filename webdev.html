@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Web Development Services</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="webdev.html" class="active">Web Development</a></li>
+                <li><a href="pcbuilding.html">PC Building</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Background Content -->
+    <section class="content">
+        <h2>Custom Web Development Solutions 🌐</h2>
+        <p>We design high-performance websites and digital products with modern tools and frameworks.</p>
+
+        <h3>We Offer:</h3>
+        <ul>
+            <li>Portfolio & Business Websites</li>
+            <li>E-Commerce Platforms</li>
+            <li>AI & Data Visualization Projects</li>
+            <li>Custom Dashboards and Tools</li>
+        </ul>
+
+        <button class="glow-button" onclick="toggleOverlay()">💰 View Pricing</button>
+    </section>
+
+    <!-- Pricing Overlay Section -->
+    <div id="pricingOverlay" class="pricing-overlay">
+        <h2>💸 Choose Your Web Development Plan</h2>
+        <div class="pricing-row">
+            <div class="price-card" onclick="redirectSignup()">
+                <h3>Basic Plan</h3>
+                <h2>₹4,999</h2>
+                <p>Perfect for personal portfolios and small projects.</p>
+            </div>
+            <div class="price-card" onclick="redirectSignup()">
+                <h3>Business Plan</h3>
+                <h2>₹9,999</h2>
+                <p>Ideal for startups and small companies.</p>
+            </div>
+            <div class="price-card" onclick="redirectSignup()">
+                <h3>Premium Plan</h3>
+                <h2>₹14,999+</h2>
+                <p>Includes e-commerce and advanced functionality.</p>
+            </div>
+        </div>
+        <button class="close-btn" onclick="toggleOverlay()">✖ Close</button>
+    </div>
+
+    <footer>
+        <p>© 2025 Project Development Hub | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
